@@ -2,7 +2,7 @@
 
 ### AI & Machine Learning Student | Python Developer | Aspiring AI Engineer
 
-I'm a third-year B.Tech student specializing in Artificial Intelligence and Machine Learning. I enjoy building AI-powered applications and creative web experiences that solve real-world problems.
+I'm a fourth-year B.Tech student specializing in Artificial Intelligence and Machine Learning. I enjoy building AI-powered applications and creative web experiences that solve real-world problems.
 
 🌸 Currently working on **SkinSense AI**  
 💻 Learning Python, Machine Learning, and Web Development  
