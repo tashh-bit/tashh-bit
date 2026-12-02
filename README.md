@@ -18,6 +18,8 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Mach
 **AI/ML:** PyTorch, TensorFlow, Machine Learning  
 **Databases:** MongoDB, SQL  
 **Tools:** Git, GitHub, VS Code
+**ai tools** :claude, chtgpt,antigravity 
+**designining tools:canva,adobe photoshop,blender
 
 ---
 
@@ -26,14 +28,7 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Mach
 **SkinSense AI**  
 An AI-powered skin analysis platform designed to analyze skin images and provide preliminary skincare insights.
 
-**Stock Price Prediction**  
-A machine learning project that predicts stock price movement using historical market data.
 
-**Civic Sense AI**  
-An AI-based disaster management concept designed to help organize citizen incident reports and support emergency response.
-
-**Moodify**  
-A mood-based music recommendation application that suggests playlists based on the user's selected mood.
 
 ---
 
