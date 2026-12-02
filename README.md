@@ -18,8 +18,8 @@ I'm a third-year B.Tech student specializing in Artificial Intelligence and Mach
 **AI/ML:** PyTorch, TensorFlow, Machine Learning  
 **Databases:** MongoDB, SQL  
 **Tools:** Git, GitHub, VS Code
-**ai tools** :claude, chtgpt,antigravity 
-**designining tools:canva,adobe photoshop,blender
+**ai tools:** claude, chtgpt,antigravity 
+**designining:** tools:canva,adobe photoshop,blender
 
 ---
 
